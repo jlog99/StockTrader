@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Development\\StockTrader\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{006FF434-6FF1-48D5-9B9E-D4B6B4439BE2}|StockTrader.csproj|c:\\development\\stocktrader\\stocktracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{006FF434-6FF1-48D5-9B9E-D4B6B4439BE2}|StockTrader.csproj|solutionrelative:stocktracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{006FF434-6FF1-48D5-9B9E-D4B6B4439BE2}|StockTrader.csproj|c:\\development\\stocktrader\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{006FF434-6FF1-48D5-9B9E-D4B6B4439BE2}|StockTrader.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 419,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StockTracker.cs",
+              "DocumentMoniker": "C:\\Development\\StockTrader\\StockTracker.cs",
+              "RelativeDocumentMoniker": "StockTracker.cs",
+              "ToolTip": "C:\\Development\\StockTrader\\StockTracker.cs",
+              "RelativeToolTip": "StockTracker.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T16:24:31.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Development\\StockTrader\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Development\\StockTrader\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:44:00.056Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

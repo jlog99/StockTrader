@@ -1,0 +1,14 @@
+C:\Development\StockTrader\bin\Debug\net8.0\StockTrader.exe
+C:\Development\StockTrader\bin\Debug\net8.0\StockTrader.deps.json
+C:\Development\StockTrader\bin\Debug\net8.0\StockTrader.runtimeconfig.json
+C:\Development\StockTrader\bin\Debug\net8.0\StockTrader.dll
+C:\Development\StockTrader\bin\Debug\net8.0\StockTrader.pdb
+C:\Development\StockTrader\obj\Debug\net8.0\StockTrader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Development\StockTrader\obj\Debug\net8.0\StockTrader.AssemblyInfoInputs.cache
+C:\Development\StockTrader\obj\Debug\net8.0\StockTrader.AssemblyInfo.cs
+C:\Development\StockTrader\obj\Debug\net8.0\StockTrader.csproj.CoreCompileInputs.cache
+C:\Development\StockTrader\obj\Debug\net8.0\StockTrader.dll
+C:\Development\StockTrader\obj\Debug\net8.0\refint\StockTrader.dll
+C:\Development\StockTrader\obj\Debug\net8.0\StockTrader.pdb
+C:\Development\StockTrader\obj\Debug\net8.0\StockTrader.genruntimeconfig.cache
+C:\Development\StockTrader\obj\Debug\net8.0\ref\StockTrader.dll
